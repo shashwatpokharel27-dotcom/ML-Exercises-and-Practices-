@@ -1,0 +1,9 @@
+# Ignore Jupyter and Python noise
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Ignore specific formats as requested
+*.pkl
+*.json
