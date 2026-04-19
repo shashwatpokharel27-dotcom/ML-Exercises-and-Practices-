@@ -1,0 +1,10 @@
+Preprocessing: Reading, cleaning, visualizing, handling outliers
+
+Feature Engineering: Encoding, scaling, creating new features
+
+Model Development: Splitting, training, hyperparameter tuning
+
+Evaluation: Testing, predicting, interpreting results
+
+EDA
+EDA is the process of analyzing and visualizing datasets to:
